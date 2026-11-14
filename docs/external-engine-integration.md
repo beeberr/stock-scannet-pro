@@ -13,8 +13,10 @@ Stock ScanNet Pro is the presentation layer. AlphaSift and Daily Stock Analysis 
 
 - AlphaSift: [Track record workflow](https://github.com/beeberr/alphasift/actions/workflows/track-record.yml)
 - Daily Stock Analysis: [Daily analysis workflow](https://github.com/beeberr/daily_stock_analysis/actions/workflows/00-daily-analysis.yml)
+- AlphaSift standalone activation: [Run AlphaSift Engine](https://github.com/beeberr/alphasift/actions/workflows/engine-activation.yml)
+- DSA standalone activation: [Run DSA Engine](https://github.com/beeberr/daily_stock_analysis/actions/workflows/engine-activation.yml)
 
-Use each workflow's **Run workflow** control for an immediate manual run. Scheduled runs continue automatically. GitHub may delay scheduled workflows; this is periodic refresh, not a permanently running or tick-by-tick service.
+Use the two **standalone activation** workflows above to start AlphaSift or DSA independently from GitHub Actions. DSA activation defaults to `force_run=true` so manual tests are not silently skipped by the market-calendar guard. The original scheduled workflows remain in place. Use each workflow's **Run workflow** control for an immediate manual run. Scheduled runs continue automatically. GitHub may delay scheduled workflows; this is periodic refresh, not a permanently running or tick-by-tick service.
 
 ## Stock ScanNet Pro endpoints
 
